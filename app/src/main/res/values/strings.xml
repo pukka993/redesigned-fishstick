@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">สมองสำรอง</string>
+    <string name="tile_label">จดด่วน</string>
+    <string name="widget_label">สมองสำรอง · จดด่วน</string>
+    <string name="widget_description">กดเพื่อจดความคิดหรือพูดเป็นข้อความทันที</string>
+</resources>
